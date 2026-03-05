@@ -3,7 +3,6 @@ import { motion } from 'framer-motion'
 const footerLinks = [
   { href: '#services', label: 'Services' },
   { href: '#about', label: 'About' },
-  { href: '#pricing', label: 'Pricing' },
 ]
 
 export default function Footer() {

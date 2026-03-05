@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion'
 
-const heroImage = 'https://images.unsplash.com/photo-1557804506-669a67965ba0?w=1200&q=80'
+const heroImage = 'https://images.unsplash.com/photo-1529636798458-92182e662485?w=1200&q=80'
 
 export default function Hero() {
   return (
@@ -8,7 +8,7 @@ export default function Hero() {
       <div className="absolute inset-0 bg-gradient-to-br from-slate-900 via-slate-800 to-blue-900">
         <img
           src={heroImage}
-          alt="Team collaboration"
+          alt=""
           className="absolute inset-0 w-full h-full object-cover opacity-25 mix-blend-overlay"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-slate-900/95 via-slate-900/70 to-transparent" />
